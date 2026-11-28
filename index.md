@@ -17,9 +17,12 @@ HTML pages linked below.
 - Designs and operates a private multi-agent system: 20+ recurring workflows, each with
   exactly one scheduled owner, run by three LLM runtimes and a self-hosted n8n server
   on one Markdown rule set, across two deliberately independent machines.
-- Thirteen completed portfolio projects, three of them deployed online. Open to AI consulting
-  and enablement, automation, and data analyst positions in Germany (employment,
-  not freelance services), available now.
+- Certificate "Data Analyst (IHK)", IHK Akademie München und Oberbayern, Nov 2026,
+  verifiable as an Open Badge:
+  https://badges-api.ihk-kompetenz.plus/public/assertions/df40c59d-3cca-4fc4-aa22-d3ef5212ccab
+- Thirteen completed portfolio projects, three of them deployed online. Open to permanent
+  roles in AI enablement, automation and data analytics in Germany (employment, not
+  freelance services), available now.
 
 ## Contact and profiles
 
@@ -64,7 +67,9 @@ outputs, AI strategy and governance, data cleaning, exploratory data analysis,
 KPI design, dashboards, Jupyter.
 
 Domain: automotive quality engineering, 8D problem solving, SPC, PPAP, APQP,
-launch management, body in white and closures, supplier quality.
+PSW submission, review of supplier PFMEA and DFMEA, launch management, body in white
+and closures, supplier quality. VDA 6.3/6.5, IATF 16949 and
+ISO 9001 as method knowledge (no auditor certificate).
 
 Languages: Russian (native), English (fluent), German (fluent, 10+ years of
 professional experience in Germany).
@@ -72,8 +77,8 @@ professional experience in Germany).
 ## Portfolio projects
 
 Thirteen completed projects, in the order of the site's parts list: by weight, the
-running systems first, not by date. Every metric below is reproducible from the linked
-repository, or demonstrable online.
+running systems first, not by date. Every metric below is traceable to its source:
+repository, dashboard or case sheet.
 
 ### 1. Arkon Manufacturing AI (live executive view on Tableau Public)
 
@@ -305,9 +310,9 @@ to the conveyor line and adapted kit sizes. Supported the introduction of new PS
 manufacturing processes and assembly robot adaptation for the Peugeot 208 and e208
 BEV.
 
-**Group Leader, Body Exterior and Interior (Ford)**, Apr 2014 - Jun 2019. Supported
-7 vehicle launches with a structured open-issues cadence across 3 plants and
-5 suppliers. Led a team of 3 engineers. Created a weekly KPI pack for 6 stakeholders
+**Group Leader, Body Exterior and Interior (Ford)**, Apr 2014 - Jun 2019. Transferred
+7 complete vehicle programs to Russia over five years, with a structured open-issues
+cadence across 3 plants and 5 suppliers. Led a team of 3 engineers. Created a weekly KPI pack for 6 stakeholders
 tracking SOP readiness on 70+ parts. Delivered 250k EUR in cost savings in total
 through standardisation and localisation initiatives.
 
@@ -352,7 +357,8 @@ design, car body construction.
 **KNRTU-KAI, Kazan** - Engineer's diploma, Mechanical Engineering Technology,
 Sep 2003 - Jul 2008, graduated with honors. Focus areas: part design, process
 engineering, material science. Diploma thesis: design of a mechanical workshop for
-oil and gas pump component production.
+oil and gas pump component production. Authorized to use the protected German
+professional title "Ingenieur" (Bezirksregierung Köln, 09/2026).
 
 ## Certificates
 
@@ -365,7 +371,7 @@ under project 2 is the practical result.
 
 ## Availability
 
-Open to AI consulting and enablement, automation, and data analyst roles in NRW,
+Open to permanent roles in AI enablement, automation and data analytics in NRW,
 on-site or hybrid, or remote within Germany, available now. Based in Cologne.
 
 ## About this site
